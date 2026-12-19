@@ -1,6 +1,6 @@
-// Listings for the student success page. One row per opportunity. Checked 2026-12-11.
+// Listings for the student success page. One row per opportunity. Checked 2026-12-19.
 window.STUDENTS = {
-"checked": "2026-12-11",
+"checked": "2026-12-19",
 "fields": {
 "E": "Economics",
 "P": "Economic policy",
@@ -48,7 +48,7 @@ window.STUDENTS = {
 ],
 "name": "Congressional Internship Program (Fall 2027)",
 "org": "Congressional Hispanic Caucus Institute (CHCI)",
-"award": "Paid placement; see the program page",
+"award": "$5,850 stipend plus $100 a month for Metro",
 "when": "March 1, 2027; summer 2027 closed December 1",
 "note": "Undergraduates and eligible recent graduates · Washington, DC · 12 weeks",
 "url": "https://chci.org/programs/congressional-internship-program/",
@@ -100,7 +100,7 @@ window.STUDENTS = {
 "name": "Congressional Internship Program (Summer 2027)",
 "org": "Congressional Black Caucus Foundation (CBCF)",
 "award": "$3,000 stipend plus housing",
-"when": "Not on the portal when checked December 11",
+"when": "Not on the portal when checked December 19",
 "note": "Rising sophomores, juniors, seniors and recent graduates · Washington, DC · May 24 – Jul 23, 2027",
 "url": "https://cbcfinc.academicworks.com/",
 "due": null
@@ -1375,7 +1375,7 @@ window.STUDENTS = {
 "name": "AEA Mentoring Program",
 "org": "AEA Committee on the Status of Minority Groups in the Economics Profession",
 "award": "Mentoring plus research and travel funding",
-"when": "Applications early in the year",
+"when": "Closed for the current cycle",
 "note": "Pairs students accepted to or enrolled in economics Ph.D. programs with mentors; participants can apply for research and travel support.",
 "url": "https://www.aeaweb.org/about-aea/committees/csmgep/mentoring",
 "due": null
@@ -1425,10 +1425,10 @@ window.STUDENTS = {
 "name": "Expanding Discovery in Economics+ (EDE+)",
 "org": "University of Chicago Booth School of Business",
 "award": "Travel and housing covered",
-"when": "2027 application not yet posted; closed mid-February last cycle",
+"when": "February 1, 2027; information session January 7",
 "note": "Summer institute for first- and second-year undergraduates exploring economics.",
 "url": "https://www.chicagobooth.edu/expanding-discovery-in-economics",
-"due": null
+"due": "2027-02-01"
 },
 {
 "kind": "early",
@@ -1939,7 +1939,7 @@ window.STUDENTS = {
 "name": "MLT Career Prep",
 "org": "Management Leadership for Tomorrow",
 "award": "Coaching, networking and employer introductions",
-"when": "Final deadline January 15, 2027",
+"when": "January 15 or February 15, 2027",
 "note": "For current sophomores, graduating fall 2028 to summer 2029. Finance, consulting and technology tracks.",
 "url": "https://mlt.org/career-prep/",
 "due": "2027-01-15"
@@ -2518,10 +2518,10 @@ window.STUDENTS = {
 "name": "GFOA scholarships",
 "org": "Government Finance Officers Association",
 "award": "$5,000 to $30,000",
-"when": "December 18, 2026",
+"when": "The deadline was December 18; check the site for any extension",
 "note": "Eleven scholarships for students planning careers in state and local government finance.",
 "url": "https://www.gfoa.org/scholarships",
-"due": "2026-12-18"
+"due": null
 },
 {
 "kind": "money",
